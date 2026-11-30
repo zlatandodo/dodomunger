@@ -1,8 +1,8 @@
 {
   "ticker": "EWA",
   "yf_symbol": "EWA",
-  "_fetched_at": "2026-11-23T17:33:54.132246+00:00",
-  "trailingPE": 18.845222,
+  "_fetched_at": "2026-11-30T18:33:41.217741+00:00",
+  "trailingPE": 19.329142,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

@@ -1,8 +1,8 @@
 {
   "ticker": "CSHI",
   "yf_symbol": "CSHI",
-  "_fetched_at": "2026-11-23T17:33:57.514290+00:00",
-  "trailingPE": 24.038227,
+  "_fetched_at": "2026-11-30T18:33:46.616308+00:00",
+  "trailingPE": 24.099045,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

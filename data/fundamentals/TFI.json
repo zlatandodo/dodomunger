@@ -1,9 +1,9 @@
 {
   "ticker": "TFI",
   "yf_symbol": "TFI",
-  "_fetched_at": "2026-11-23T17:33:26.834678+00:00",
+  "_fetched_at": "2026-11-30T18:33:05.787048+00:00",
   "trailingPE": null,
-  "forwardPE": 26.380001,
+  "forwardPE": 26.44611,
   "priceToBook": null,
   "debtToEquity": null,
   "currentRatio": null,

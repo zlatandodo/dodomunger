@@ -1,8 +1,8 @@
 {
   "ticker": "EPI",
   "yf_symbol": "EPI",
-  "_fetched_at": "2026-11-23T17:33:38.235787+00:00",
-  "trailingPE": 19.052408,
+  "_fetched_at": "2026-11-30T18:33:20.407527+00:00",
+  "trailingPE": 19.554686,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

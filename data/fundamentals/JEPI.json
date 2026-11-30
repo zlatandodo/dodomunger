@@ -1,8 +1,8 @@
 {
   "ticker": "JEPI",
   "yf_symbol": "JEPI",
-  "_fetched_at": "2026-11-23T17:32:13.884463+00:00",
-  "trailingPE": 23.434763,
+  "_fetched_at": "2026-11-30T18:31:41.044226+00:00",
+  "trailingPE": 23.845568,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

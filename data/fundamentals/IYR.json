@@ -1,10 +1,10 @@
 {
   "ticker": "IYR",
   "yf_symbol": "IYR",
-  "_fetched_at": "2026-11-23T17:33:17.434399+00:00",
-  "trailingPE": 25.380411,
+  "_fetched_at": "2026-11-30T18:32:52.783809+00:00",
+  "trailingPE": 26.14967,
   "forwardPE": null,
-  "priceToBook": 0.9664506,
+  "priceToBook": 0.99574286,
   "debtToEquity": null,
   "currentRatio": null,
   "quickRatio": null,

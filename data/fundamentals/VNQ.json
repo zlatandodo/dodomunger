@@ -1,8 +1,8 @@
 {
   "ticker": "VNQ",
   "yf_symbol": "VNQ",
-  "_fetched_at": "2026-11-23T17:32:19.259943+00:00",
-  "trailingPE": 29.41951,
+  "_fetched_at": "2026-11-30T18:31:47.455199+00:00",
+  "trailingPE": 30.28502,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

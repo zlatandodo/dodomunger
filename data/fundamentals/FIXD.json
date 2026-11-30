@@ -1,8 +1,8 @@
 {
   "ticker": "FIXD",
   "yf_symbol": "FIXD",
-  "_fetched_at": "2026-11-23T17:33:24.525626+00:00",
-  "trailingPE": 20.989782,
+  "_fetched_at": "2026-11-30T18:33:02.550899+00:00",
+  "trailingPE": 21.017422,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

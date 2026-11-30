@@ -1,8 +1,8 @@
 {
   "ticker": "SJNK",
   "yf_symbol": "SJNK",
-  "_fetched_at": "2026-11-23T17:33:12.798029+00:00",
-  "trailingPE": 0.8669326,
+  "_fetched_at": "2026-11-30T18:32:46.640615+00:00",
+  "trailingPE": 0.8667513,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

@@ -1,8 +1,8 @@
 {
   "ticker": "XLRE",
   "yf_symbol": "XLRE",
-  "_fetched_at": "2026-11-23T17:32:52.252801+00:00",
-  "trailingPE": 28.626362,
+  "_fetched_at": "2026-11-30T18:32:24.973816+00:00",
+  "trailingPE": 29.501112,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

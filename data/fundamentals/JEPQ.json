@@ -1,8 +1,8 @@
 {
   "ticker": "JEPQ",
   "yf_symbol": "JEPQ",
-  "_fetched_at": "2026-11-23T17:32:19.934741+00:00",
-  "trailingPE": 26.554876,
+  "_fetched_at": "2026-11-30T18:31:48.269666+00:00",
+  "trailingPE": 26.824743,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

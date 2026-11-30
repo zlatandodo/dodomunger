@@ -1,8 +1,8 @@
 {
   "ticker": "FXI",
   "yf_symbol": "FXI",
-  "_fetched_at": "2026-11-23T17:33:06.010307+00:00",
-  "trailingPE": 8.77839,
+  "_fetched_at": "2026-11-30T18:32:40.223994+00:00",
+  "trailingPE": 8.828083,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

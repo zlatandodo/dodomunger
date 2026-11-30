@@ -1,7 +1,7 @@
 {
   "ticker": "BIPC",
   "yf_symbol": "BIPC",
-  "_fetched_at": "2026-11-23T17:31:29.185188+00:00",
+  "_fetched_at": "2026-11-30T18:30:38.367263+00:00",
   "trailingPE": null,
   "forwardPE": 20.990196,
   "priceToBook": -3.9047968,
@@ -21,7 +21,7 @@
   "trailingEps": -2.11,
   "forwardEps": 2.04,
   "marketCap": 5267762176,
-  "longName": "Brookfield Infrastructure Corporation",
+  "longName": "Brookfield Infrastructure Corp",
   "sector": "Utilities",
   "industry": "Utilities - Regulated Gas",
   "_ok": true

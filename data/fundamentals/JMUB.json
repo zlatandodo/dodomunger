@@ -1,8 +1,8 @@
 {
   "ticker": "JMUB",
   "yf_symbol": "JMUB",
-  "_fetched_at": "2026-11-23T17:32:55.139298+00:00",
-  "trailingPE": 9.919157,
+  "_fetched_at": "2026-11-30T18:32:28.798433+00:00",
+  "trailingPE": 9.929295,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

@@ -1,8 +1,8 @@
 {
   "ticker": "CGCP",
   "yf_symbol": "CGCP",
-  "_fetched_at": "2026-11-23T17:32:54.545522+00:00",
-  "trailingPE": 10.451716,
+  "_fetched_at": "2026-11-30T18:32:28.064713+00:00",
+  "trailingPE": 10.418311,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

@@ -1,8 +1,8 @@
 {
   "ticker": "JPIE",
   "yf_symbol": "JPIE",
-  "_fetched_at": "2026-11-23T17:32:51.096519+00:00",
-  "trailingPE": 19.639593,
+  "_fetched_at": "2026-11-30T18:32:23.412007+00:00",
+  "trailingPE": 19.670073,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

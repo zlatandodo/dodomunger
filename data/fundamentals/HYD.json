@@ -1,9 +1,9 @@
 {
   "ticker": "HYD",
   "yf_symbol": "HYD",
-  "_fetched_at": "2026-11-23T17:33:18.004234+00:00",
+  "_fetched_at": "2026-11-30T18:32:53.517925+00:00",
   "trailingPE": null,
-  "forwardPE": -2450.25,
+  "forwardPE": -2459.75,
   "priceToBook": null,
   "debtToEquity": null,
   "currentRatio": null,

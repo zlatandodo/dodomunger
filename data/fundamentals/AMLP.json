@@ -1,8 +1,8 @@
 {
   "ticker": "AMLP",
   "yf_symbol": "AMLP",
-  "_fetched_at": "2026-11-23T17:32:37.281902+00:00",
-  "trailingPE": 13.482804,
+  "_fetched_at": "2026-11-30T18:32:08.441440+00:00",
+  "trailingPE": 13.671182,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

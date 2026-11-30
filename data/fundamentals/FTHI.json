@@ -1,8 +1,8 @@
 {
   "ticker": "FTHI",
   "yf_symbol": "FTHI",
-  "_fetched_at": "2026-11-23T17:33:40.009045+00:00",
-  "trailingPE": 20.677286,
+  "_fetched_at": "2026-11-30T18:33:23.131379+00:00",
+  "trailingPE": 20.936813,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

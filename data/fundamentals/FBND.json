@@ -1,8 +1,8 @@
 {
   "ticker": "FBND",
   "yf_symbol": "FBND",
-  "_fetched_at": "2026-11-23T17:32:26.428936+00:00",
-  "trailingPE": 8.740299,
+  "_fetched_at": "2026-11-30T18:31:54.611426+00:00",
+  "trailingPE": 8.710587,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

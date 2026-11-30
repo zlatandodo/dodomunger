@@ -1,8 +1,8 @@
 {
   "ticker": "IHF",
   "yf_symbol": "IHF",
-  "_fetched_at": "2026-11-23T17:34:02.204758+00:00",
-  "trailingPE": 18.662788,
+  "_fetched_at": "2026-11-30T18:33:52.774769+00:00",
+  "trailingPE": 19.110641,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

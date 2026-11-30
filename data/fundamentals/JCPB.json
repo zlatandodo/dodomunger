@@ -1,8 +1,8 @@
 {
   "ticker": "JCPB",
   "yf_symbol": "JCPB",
-  "_fetched_at": "2026-11-23T17:32:40.688373+00:00",
-  "trailingPE": 58.867302,
+  "_fetched_at": "2026-11-30T18:32:12.423229+00:00",
+  "trailingPE": 58.92563,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

@@ -1,8 +1,8 @@
 {
   "ticker": "ISTB",
   "yf_symbol": "ISTB",
-  "_fetched_at": "2026-11-23T17:33:13.351293+00:00",
-  "trailingPE": 10.785669,
+  "_fetched_at": "2026-11-30T18:32:47.418408+00:00",
+  "trailingPE": 10.787784,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

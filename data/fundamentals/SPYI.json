@@ -1,8 +1,8 @@
 {
   "ticker": "SPYI",
   "yf_symbol": "SPYI",
-  "_fetched_at": "2026-11-23T17:32:49.990557+00:00",
-  "trailingPE": 22.943007,
+  "_fetched_at": "2026-11-30T18:32:22.665765+00:00",
+  "trailingPE": 23.258095,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

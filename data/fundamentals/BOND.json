@@ -1,8 +1,8 @@
 {
   "ticker": "BOND",
   "yf_symbol": "BOND",
-  "_fetched_at": "2026-11-23T17:32:52.866197+00:00",
-  "trailingPE": 1.5691274,
+  "_fetched_at": "2026-11-30T18:32:25.743991+00:00",
+  "trailingPE": 1.5717363,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

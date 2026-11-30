@@ -1,8 +1,8 @@
 {
   "ticker": "USHY",
   "yf_symbol": "USHY",
-  "_fetched_at": "2026-11-23T17:32:24.694185+00:00",
-  "trailingPE": 10.383074,
+  "_fetched_at": "2026-11-30T18:31:53.039848+00:00",
+  "trailingPE": 10.391877,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,

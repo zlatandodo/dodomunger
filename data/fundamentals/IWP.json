@@ -1,8 +1,8 @@
 {
   "ticker": "IWP",
   "yf_symbol": "IWP",
-  "_fetched_at": "2026-11-23T17:32:28.174430+00:00",
-  "trailingPE": 25.407906,
+  "_fetched_at": "2026-11-30T18:31:56.823166+00:00",
+  "trailingPE": 26.296036,
   "forwardPE": null,
   "priceToBook": null,
   "debtToEquity": null,
